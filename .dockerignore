@@ -1,0 +1,13 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+.env
+data
+*.db
+users.txt
+orders.txt
+news.txt
+README.md
+*.md
